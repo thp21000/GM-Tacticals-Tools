@@ -19,3 +19,9 @@ Les illustrations et la démonstration de la page sont originales et illustrativ
 Pour éditer la page : index.html contient les textes français et anglais (attributs data-fr et data-en), site.css le design, site.js les interactions. À chaque modification de main, incrémenter manifest.json. Tester les filtres, la langue, la démonstration, la copie d'URL et la navigation sur mobile et desktop.
 
 Pour tester localement : `python -m http.server 8000`, puis ouvrir http://localhost:8000/.
+
+## Pages des modules et visuels (1.0.02)
+
+Les 12 pages bilingues se trouvent dans `modules/<nom>/index.html`, avec liens locaux depuis l’accueil. Les démonstrations HTML/SVG sont illustratives, pas des captures ni le moteur de l’extension. Le relief de la table, des pions et du dé repose sur des transformations CSS 3D, sans bibliothèque ni WebGL. Animation désactivable, respect de `prefers-reduced-motion`, arrêt hors écran. `motion.js` contient les interactions.
+
+Les 14 fichiers `assets/` sont des copies exactes des visuels originaux : [Tactical GM Suite](https://github.com/thp21000/Tactical-GM-Suite/tree/b62805765f10ce8122f3f2819dd5c5270a96e36f) et [Loot Tables](https://github.com/thp21000/loot-tables-for-OBR/tree/f49e4d03fd585ba9cea2eb77c722348317f17c1e). Les pages concernées indiquent la source de chaque image. Les GIF de démonstration de Loot Tables autonome restent liés à la source, à ouvrir volontairement en raison de leur taille. Des captures réelles de Tactical GM Suite en salle Owlbear restent à ajouter.
